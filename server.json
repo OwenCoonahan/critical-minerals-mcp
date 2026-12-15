@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.OwenCoonahan/critical-minerals",
+  "description": "Sourced export controls, supply data and events for copper, lithium, nickel, cobalt and more.",
+  "title": "Critical Minerals",
+  "version": "0.1.1",
+  "websiteUrl": "https://mineralsterminal.com/docs",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mineralsterminal.com/mcp"
+    }
+  ]
+}
